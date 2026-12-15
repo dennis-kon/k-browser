@@ -1,0 +1,798 @@
+{
+  ".vs/k-browser.vbproj.dtbcache.json": {
+    "mtime": 1785611936.8222969,
+    "seen": 1797284962.1835191,
+    "ast_hash": "8544a693a9a43b1294115030d11d914c",
+    "semantic_hash": "8544a693a9a43b1294115030d11d914c",
+    "ast_empty": true
+  },
+  ".vs/k-browser/v17/DocumentLayout.backup.json": {
+    "mtime": 1793995607.813553,
+    "seen": 1797284962.1835191,
+    "ast_hash": "65e9d4f4facb36361041108f33c382fb",
+    "semantic_hash": "65e9d4f4facb36361041108f33c382fb",
+    "ast_empty": true
+  },
+  ".vs/k-browser/v17/DocumentLayout.json": {
+    "mtime": 1793995903.9203305,
+    "seen": 1797284962.1835191,
+    "ast_hash": "65e9d4f4facb36361041108f33c382fb",
+    "semantic_hash": "65e9d4f4facb36361041108f33c382fb",
+    "ast_empty": true
+  },
+  ".vs/k-browser/v17/ResourceExplorer/settings.json": {
+    "mtime": 1785662084.428161,
+    "seen": 1797284962.1835191,
+    "ast_hash": "940aaa5fd2b237d4506d209ca7509c69",
+    "semantic_hash": "940aaa5fd2b237d4506d209ca7509c69",
+    "ast_empty": true
+  },
+  "build-installer.ps1": {
+    "mtime": 1792240464.8454323,
+    "seen": 1797284962.1835191,
+    "ast_hash": "4664130b069b5c5260a6ff19e51d0bf5",
+    "semantic_hash": "4664130b069b5c5260a6ff19e51d0bf5"
+  },
+  "k-browser.sln": {
+    "mtime": 1792270025.2427752,
+    "seen": 1797284962.1835191,
+    "ast_hash": "cc8a0f924a801314d1d43f1352a64c42",
+    "semantic_hash": "cc8a0f924a801314d1d43f1352a64c42"
+  },
+  "k-browser.vbproj": {
+    "mtime": 1792270025.243782,
+    "seen": 1797284962.1835191,
+    "ast_hash": "fa4dc6b2d619ca624bedb0da90017bff",
+    "semantic_hash": "fa4dc6b2d619ca624bedb0da90017bff"
+  },
+  "tests/K-Browser.Tests/K-Browser.Tests.vbproj": {
+    "mtime": 1792270025.2633066,
+    "seen": 1797284962.1845388,
+    "ast_hash": "22c73dcc030a72fb8f71acb97fde5836",
+    "semantic_hash": "22c73dcc030a72fb8f71acb97fde5836"
+  },
+  "AboutBox.designer.vb": {
+    "mtime": 1792313179.765948,
+    "seen": 1797286255.6796365,
+    "ast_hash": "93a8bf83439b0fc22a872646b45fc512",
+    "semantic_hash": "93a8bf83439b0fc22a872646b45fc512"
+  },
+  "AboutBox.vb": {
+    "mtime": 1792313179.7488563,
+    "seen": 1797286255.6796365,
+    "ast_hash": "0bd0015fc87b4069bb6f315088af15cc",
+    "semantic_hash": "0bd0015fc87b4069bb6f315088af15cc"
+  },
+  "AdBlockEngine.vb": {
+    "mtime": 1792328853.5432155,
+    "seen": 1797286255.6796365,
+    "ast_hash": "3e16599dfeabb643282557c7f5606a64",
+    "semantic_hash": "3e16599dfeabb643282557c7f5606a64"
+  },
+  "AdBlockPopup.Designer.vb": {
+    "mtime": 1792270025.1652584,
+    "seen": 1797286255.6796365,
+    "ast_hash": "4656ee300c5ee7baf4794c3d6a32bcb7",
+    "semantic_hash": "4656ee300c5ee7baf4794c3d6a32bcb7"
+  },
+  "AdBlockPopup.vb": {
+    "mtime": 1792270025.1669805,
+    "seen": 1797286255.6796365,
+    "ast_hash": "baeaa279c9b625d90f9f6311c24c3ba4",
+    "semantic_hash": "baeaa279c9b625d90f9f6311c24c3ba4"
+  },
+  "AdBlockRequestFilter.vb": {
+    "mtime": 1792328825.431691,
+    "seen": 1797286255.6796365,
+    "ast_hash": "199bacaea98a21cf552f8b473f507399",
+    "semantic_hash": "199bacaea98a21cf552f8b473f507399"
+  },
+  "AdBlockRuleSet.vb": {
+    "mtime": 1792328678.2877598,
+    "seen": 1797286255.6796365,
+    "ast_hash": "f58209d2662140939b38d8f36515f149",
+    "semantic_hash": "f58209d2662140939b38d8f36515f149"
+  },
+  "AdBlockTrie.vb": {
+    "mtime": 1785612289.4291015,
+    "seen": 1797286255.6796365,
+    "ast_hash": "b4cae09a86e854e278126e85eddb75e2",
+    "semantic_hash": "b4cae09a86e854e278126e85eddb75e2"
+  },
+  "AdBlockerSettings.Designer.vb": {
+    "mtime": 1785652327.8660643,
+    "seen": 1797286255.6796365,
+    "ast_hash": "18ef435cfd79e669065b3d45c3fdeb9f",
+    "semantic_hash": "18ef435cfd79e669065b3d45c3fdeb9f"
+  },
+  "AdBlockerSettings.vb": {
+    "mtime": 1792328828.5972445,
+    "seen": 1797286255.6796365,
+    "ast_hash": "224e893afa298d8cef16ec03deae340e",
+    "semantic_hash": "224e893afa298d8cef16ec03deae340e"
+  },
+  "AppManager.vb": {
+    "mtime": 1792329370.7282205,
+    "seen": 1797286255.6796365,
+    "ast_hash": "67a1d5145b8a2d8f4f5d3bb7bdaef642",
+    "semantic_hash": "67a1d5145b8a2d8f4f5d3bb7bdaef642"
+  },
+  "ApplicationEvents.vb": {
+    "mtime": 1792310149.4288218,
+    "seen": 1797286255.6796365,
+    "ast_hash": "2ae6cf1cd311bda9fc350e096081a549",
+    "semantic_hash": "2ae6cf1cd311bda9fc350e096081a549"
+  },
+  "BackupService.vb": {
+    "mtime": 1785789300.6555936,
+    "seen": 1797286255.6796365,
+    "ast_hash": "ece527226b9e5c226bdc852ca1888f62",
+    "semantic_hash": "ece527226b9e5c226bdc852ca1888f62"
+  },
+  "BackupValidator.vb": {
+    "mtime": 1792310311.6633832,
+    "seen": 1797286255.6796365,
+    "ast_hash": "afd995406211a2f949e500a88552d356",
+    "semantic_hash": "afd995406211a2f949e500a88552d356"
+  },
+  "Bookmarks.Designer.vb": {
+    "mtime": 1785589647.9284537,
+    "seen": 1797286255.6796365,
+    "ast_hash": "15e58c28e86535cb27e57ef902c6550a",
+    "semantic_hash": "15e58c28e86535cb27e57ef902c6550a"
+  },
+  "Bookmarks.vb": {
+    "mtime": 1785611328.2048595,
+    "seen": 1797286255.6796365,
+    "ast_hash": "19d53504cf9c7d871bcc0076f92854c4",
+    "semantic_hash": "19d53504cf9c7d871bcc0076f92854c4"
+  },
+  "BrowserInitializationService.vb": {
+    "mtime": 1792329198.9824586,
+    "seen": 1797286255.6796365,
+    "ast_hash": "e2662cad70a33d16c771ee599bcdb0b1",
+    "semantic_hash": "e2662cad70a33d16c771ee599bcdb0b1"
+  },
+  "CapturePromptGate.vb": {
+    "mtime": 1792308320.0817664,
+    "seen": 1797286255.6796365,
+    "ast_hash": "d0815a8e20b1316113cd86419e2f1f80",
+    "semantic_hash": "d0815a8e20b1316113cd86419e2f1f80"
+  },
+  "CookieExportService.vb": {
+    "mtime": 1792310129.9039621,
+    "seen": 1797286255.6796365,
+    "ast_hash": "e67a4c9a620542dc7271dfa7dfd7b9db",
+    "semantic_hash": "e67a4c9a620542dc7271dfa7dfd7b9db"
+  },
+  "CookieItem.vb": {
+    "mtime": 1785788070.8239124,
+    "seen": 1797286255.6796365,
+    "ast_hash": "16644337c2b3a73ec84ca28a22cce31f",
+    "semantic_hash": "16644337c2b3a73ec84ca28a22cce31f"
+  },
+  "CookieService.vb": {
+    "mtime": 1785788236.2611992,
+    "seen": 1797286255.6796365,
+    "ast_hash": "6b7b64d95a5e2b7fddc85da02961aa98",
+    "semantic_hash": "6b7b64d95a5e2b7fddc85da02961aa98"
+  },
+  "CookieViewer.designer.vb": {
+    "mtime": 1792270025.1970408,
+    "seen": 1797286255.6796365,
+    "ast_hash": "9305db2bc1a2c67ad09ebdd4c18ff5cc",
+    "semantic_hash": "9305db2bc1a2c67ad09ebdd4c18ff5cc"
+  },
+  "CookieViewer.vb": {
+    "mtime": 1792270025.2000449,
+    "seen": 1797286255.6796365,
+    "ast_hash": "bd1bfacd839def4e517bd73e72e1383b",
+    "semantic_hash": "bd1bfacd839def4e517bd73e72e1383b"
+  },
+  "CredentialDetectionService.vb": {
+    "mtime": 1792330432.4335175,
+    "seen": 1797286255.6796365,
+    "ast_hash": "869c102a541c05f32f811ae2d8db3ae1",
+    "semantic_hash": "869c102a541c05f32f811ae2d8db3ae1"
+  },
+  "CredentialEntry.vb": {
+    "mtime": 1785909366.4083376,
+    "seen": 1797286255.6796365,
+    "ast_hash": "22d434d9480dfa1df1d627aebd6cbc99",
+    "semantic_hash": "22d434d9480dfa1df1d627aebd6cbc99"
+  },
+  "ExternalBrowser.vb": {
+    "mtime": 1792310312.7451653,
+    "seen": 1797286255.6796365,
+    "ast_hash": "b4d5497652c537353ea5f2394c79546b",
+    "semantic_hash": "b4d5497652c537353ea5f2394c79546b"
+  },
+  "FaviconService.vb": {
+    "mtime": 1792270025.2010977,
+    "seen": 1797286255.6796365,
+    "ast_hash": "9e532d40ce9e3991ef27e292f7ec7a2d",
+    "semantic_hash": "9e532d40ce9e3991ef27e292f7ec7a2d"
+  },
+  "FluentIcon.vb": {
+    "mtime": 1792270025.2021043,
+    "seen": 1797286255.6796365,
+    "ast_hash": "994c8ebcf046af518bd8969c239e0b84",
+    "semantic_hash": "994c8ebcf046af518bd8969c239e0b84"
+  },
+  "Form1.Designer.vb": {
+    "mtime": 1792273260.147134,
+    "seen": 1797286255.6796365,
+    "ast_hash": "1406c1ccad3922fe622e4ed15b564442",
+    "semantic_hash": "1406c1ccad3922fe622e4ed15b564442"
+  },
+  "Form1.vb": {
+    "mtime": 1792330432.5477622,
+    "seen": 1797286255.6796365,
+    "ast_hash": "151d1f34981d0b97351806da2dfd30ab",
+    "semantic_hash": "151d1f34981d0b97351806da2dfd30ab"
+  },
+  "Form12.designer.vb": {
+    "mtime": 1743972692.587412,
+    "seen": 1797286255.6796365,
+    "ast_hash": "ba8fcb12c917a471a1bf904c4864eaf4",
+    "semantic_hash": "ba8fcb12c917a471a1bf904c4864eaf4"
+  },
+  "Form12.vb": {
+    "mtime": 1775681504.6169868,
+    "seen": 1797286255.6796365,
+    "ast_hash": "b707bde2ff06e8324347525570ad633b",
+    "semantic_hash": "b707bde2ff06e8324347525570ad633b"
+  },
+  "Form3.designer.vb": {
+    "mtime": 1743972692.5894182,
+    "seen": 1797286255.6796365,
+    "ast_hash": "1ee080d9feb7e6ea505013b808314154",
+    "semantic_hash": "1ee080d9feb7e6ea505013b808314154"
+  },
+  "Form3.vb": {
+    "mtime": 1785565953.2622468,
+    "seen": 1797286255.6796365,
+    "ast_hash": "e90bd7c2d46a7f1f80f7b700e91a33e5",
+    "semantic_hash": "e90bd7c2d46a7f1f80f7b700e91a33e5"
+  },
+  "Form4.designer.vb": {
+    "mtime": 1774607251.3536751,
+    "seen": 1797286255.6796365,
+    "ast_hash": "59a69b1d5b67cf759d4134f24b9d4bcd",
+    "semantic_hash": "59a69b1d5b67cf759d4134f24b9d4bcd"
+  },
+  "Form4.vb": {
+    "mtime": 1743972793.817804,
+    "seen": 1797286255.6796365,
+    "ast_hash": "61b4206f106de960efe56128b9ca27e0",
+    "semantic_hash": "61b4206f106de960efe56128b9ca27e0"
+  },
+  "FtpSecurity.vb": {
+    "mtime": 1792310313.818121,
+    "seen": 1797286255.6796365,
+    "ast_hash": "3121d17c831037b7ccbcf61bd8f53381",
+    "semantic_hash": "3121d17c831037b7ccbcf61bd8f53381"
+  },
+  "History.Designer.vb": {
+    "mtime": 1785591287.2550626,
+    "seen": 1797286255.6796365,
+    "ast_hash": "8d07d244752fbc8b405f0ff8af4ea231",
+    "semantic_hash": "8d07d244752fbc8b405f0ff8af4ea231"
+  },
+  "History.vb": {
+    "mtime": 1785611321.155353,
+    "seen": 1797286255.6796365,
+    "ast_hash": "d735a1551b338d90d6ff1f1072477cdb",
+    "semantic_hash": "d735a1551b338d90d6ff1f1072477cdb"
+  },
+  "HistoryRecorder.vb": {
+    "mtime": 1792328567.5937927,
+    "seen": 1797286255.6796365,
+    "ast_hash": "b920a4fe23187d1e3c61dd61d45b1f1f",
+    "semantic_hash": "b920a4fe23187d1e3c61dd61d45b1f1f"
+  },
+  "IconService.vb": {
+    "mtime": 1792270025.2093067,
+    "seen": 1797286255.6796365,
+    "ast_hash": "601770c01661ddede2795027b2dafcff",
+    "semantic_hash": "601770c01661ddede2795027b2dafcff"
+  },
+  "IconToolStripRenderer.vb": {
+    "mtime": 1792270025.2118194,
+    "seen": 1797286255.6796365,
+    "ast_hash": "fb53f73b362bc27b6fbb6c0191e1638c",
+    "semantic_hash": "fb53f73b362bc27b6fbb6c0191e1638c"
+  },
+  "ListItem.vb": {
+    "mtime": 1775681504.710395,
+    "seen": 1797286255.6796365,
+    "ast_hash": "d732c1aa0a869ca98f62c2b80c8d1906",
+    "semantic_hash": "d732c1aa0a869ca98f62c2b80c8d1906"
+  },
+  "My Project/Application.Designer.vb": {
+    "mtime": 1774602300.4615154,
+    "seen": 1797286255.6796365,
+    "ast_hash": "b7783f031ed71e9878e568779408b3a8",
+    "semantic_hash": "b7783f031ed71e9878e568779408b3a8"
+  },
+  "My Project/AssemblyInfo.vb": {
+    "mtime": 1792312683.2333364,
+    "seen": 1797286255.6796365,
+    "ast_hash": "8dc9b465bec997f48317c4a936dfbc82",
+    "semantic_hash": "8dc9b465bec997f48317c4a936dfbc82"
+  },
+  "My Project/Resources.Designer.vb": {
+    "mtime": 1774602300.7937052,
+    "seen": 1797286255.6796365,
+    "ast_hash": "b4c81741a1f4d5bcef265a30b3cc0e55",
+    "semantic_hash": "b4c81741a1f4d5bcef265a30b3cc0e55"
+  },
+  "My Project/Settings.Designer.vb": {
+    "mtime": 1785858962.2612815,
+    "seen": 1797286255.6796365,
+    "ast_hash": "9b2b599f55c67338083e322f13664d43",
+    "semantic_hash": "9b2b599f55c67338083e322f13664d43"
+  },
+  "PasswordDetailForm.Designer.vb": {
+    "mtime": 1792270025.2118194,
+    "seen": 1797286255.6796365,
+    "ast_hash": "0054a715ea142d0d44ce795aaa6c17ce",
+    "semantic_hash": "0054a715ea142d0d44ce795aaa6c17ce"
+  },
+  "PasswordDetailForm.vb": {
+    "mtime": 1792270025.2138474,
+    "seen": 1797286255.6796365,
+    "ast_hash": "c8b5aa1b2e62980681f3136843c272f6",
+    "semantic_hash": "c8b5aa1b2e62980681f3136843c272f6"
+  },
+  "PasswordManagerService.vb": {
+    "mtime": 1792308241.7730856,
+    "seen": 1797286255.6796365,
+    "ast_hash": "083a01f4a297fef7fed3c287aace7d23",
+    "semantic_hash": "083a01f4a297fef7fed3c287aace7d23"
+  },
+  "PerformanceSettingsModel.vb": {
+    "mtime": 1785790470.7884786,
+    "seen": 1797286255.6796365,
+    "ast_hash": "51c668b6a6a769ac839461d219d153cd",
+    "semantic_hash": "51c668b6a6a769ac839461d219d153cd"
+  },
+  "PerformanceSettingsService.vb": {
+    "mtime": 1785790554.9071634,
+    "seen": 1797286255.6796365,
+    "ast_hash": "abed6d6f39fa20b5e94a74e4ab6f612a",
+    "semantic_hash": "abed6d6f39fa20b5e94a74e4ab6f612a"
+  },
+  "Phising.designer.vb": {
+    "mtime": 1743972692.5951848,
+    "seen": 1797286255.6796365,
+    "ast_hash": "5d3c2ec667e9fa30d207fdcb1a9fa71a",
+    "semantic_hash": "5d3c2ec667e9fa30d207fdcb1a9fa71a"
+  },
+  "Phising.vb": {
+    "mtime": 1785661803.1584291,
+    "seen": 1797286255.6796365,
+    "ast_hash": "7ddacd25e28dfc61ace5be926be9a780",
+    "semantic_hash": "7ddacd25e28dfc61ace5be926be9a780"
+  },
+  "PrivacySettingsModel.vb": {
+    "mtime": 1785909379.6424992,
+    "seen": 1797286255.6796365,
+    "ast_hash": "3209b186cb5b6d47ef0025ee510465f6",
+    "semantic_hash": "3209b186cb5b6d47ef0025ee510465f6"
+  },
+  "PrivacySettingsService.vb": {
+    "mtime": 1785788087.286532,
+    "seen": 1797286255.6796365,
+    "ast_hash": "084412c1083f6d0b0f003fc56847d4df",
+    "semantic_hash": "084412c1083f6d0b0f003fc56847d4df"
+  },
+  "PrivateBrowserForm.Designer.vb": {
+    "mtime": 1792270025.2158551,
+    "seen": 1797286255.6796365,
+    "ast_hash": "9f864d8951c8c7714e59e136cec17bd3",
+    "semantic_hash": "9f864d8951c8c7714e59e136cec17bd3"
+  },
+  "PrivateBrowserForm.vb": {
+    "mtime": 1792330285.2188685,
+    "seen": 1797286255.6796365,
+    "ast_hash": "ae1dba1d724a1a069759304c5fc54894",
+    "semantic_hash": "ae1dba1d724a1a069759304c5fc54894"
+  },
+  "PrivateSessionService.vb": {
+    "mtime": 1792330243.6923416,
+    "seen": 1797286255.6796365,
+    "ast_hash": "6f213e303431955dcf29ae0710eb8cdd",
+    "semantic_hash": "6f213e303431955dcf29ae0710eb8cdd"
+  },
+  "RestoreService.vb": {
+    "mtime": 1792310369.5398867,
+    "seen": 1797286255.6796365,
+    "ast_hash": "09fe9a4da43ee5368798d2d660e83ade",
+    "semantic_hash": "09fe9a4da43ee5368798d2d660e83ade"
+  },
+  "Rss.designer.vb": {
+    "mtime": 1792270025.2189484,
+    "seen": 1797286255.6796365,
+    "ast_hash": "1b79b63b6ba5b6af708fdb458fbe5c78",
+    "semantic_hash": "1b79b63b6ba5b6af708fdb458fbe5c78"
+  },
+  "Rss.vb": {
+    "mtime": 1792270025.2209597,
+    "seen": 1797286255.6796365,
+    "ast_hash": "e4370d3fc084936aac92fdd2da990576",
+    "semantic_hash": "e4370d3fc084936aac92fdd2da990576"
+  },
+  "SavePasswordForm.Designer.vb": {
+    "mtime": 1792270025.222968,
+    "seen": 1797286255.6796365,
+    "ast_hash": "ef8cca0fb98c2dbbed8a9c9746d10a47",
+    "semantic_hash": "ef8cca0fb98c2dbbed8a9c9746d10a47"
+  },
+  "SavePasswordForm.vb": {
+    "mtime": 1792270025.2249782,
+    "seen": 1797286255.6796365,
+    "ast_hash": "dc827dde7c322f63dbb693761f31a955",
+    "semantic_hash": "dc827dde7c322f63dbb693761f31a955"
+  },
+  "SecureStorageService.vb": {
+    "mtime": 1792310440.1739583,
+    "seen": 1797286255.6796365,
+    "ast_hash": "653022e6c6caf4745439f838b9e379fd",
+    "semantic_hash": "653022e6c6caf4745439f838b9e379fd"
+  },
+  "SessionModel.vb": {
+    "mtime": 1785789280.264404,
+    "seen": 1797286255.6796365,
+    "ast_hash": "64f96f779b74a4352fd2b90344d3bccc",
+    "semantic_hash": "64f96f779b74a4352fd2b90344d3bccc"
+  },
+  "SessionService.vb": {
+    "mtime": 1785790109.0745368,
+    "seen": 1797286255.6796365,
+    "ast_hash": "3910bf188966ab41431b265342d12df9",
+    "semantic_hash": "3910bf188966ab41431b265342d12df9"
+  },
+  "Settings.designer.vb": {
+    "mtime": 1792329282.113581,
+    "seen": 1797286255.6796365,
+    "ast_hash": "96917a9f5ebc3d388772826a096826ad",
+    "semantic_hash": "96917a9f5ebc3d388772826a096826ad"
+  },
+  "Settings.vb": {
+    "mtime": 1792329292.031998,
+    "seen": 1797286255.6796365,
+    "ast_hash": "10a4c113fcbbea611620d2de9e469708",
+    "semantic_hash": "10a4c113fcbbea611620d2de9e469708"
+  },
+  "SettingsManager.vb": {
+    "mtime": 1785651832.8900125,
+    "seen": 1797286255.6796365,
+    "ast_hash": "87f15adb294848a8a08202a5b641855a",
+    "semantic_hash": "87f15adb294848a8a08202a5b641855a"
+  },
+  "SettingsService.vb": {
+    "mtime": 1792328925.9943712,
+    "seen": 1797286255.6796365,
+    "ast_hash": "29e2f46a2c338504808a2346323d0e20",
+    "semantic_hash": "29e2f46a2c338504808a2346323d0e20"
+  },
+  "SiteFilter.vb": {
+    "mtime": 1792309927.1059422,
+    "seen": 1797286255.6796365,
+    "ast_hash": "bd337066cf0a686dd8f82b9ddb4a21c6",
+    "semantic_hash": "bd337066cf0a686dd8f82b9ddb4a21c6"
+  },
+  "Source.designer.vb": {
+    "mtime": 1792270025.2284966,
+    "seen": 1797286255.6796365,
+    "ast_hash": "a748a062335ba82a2ffe0703c3601967",
+    "semantic_hash": "a748a062335ba82a2ffe0703c3601967"
+  },
+  "Source.vb": {
+    "mtime": 1792270025.230517,
+    "seen": 1797286255.6796365,
+    "ast_hash": "040c1ff25970d5aa989274baf15d556d",
+    "semantic_hash": "040c1ff25970d5aa989274baf15d556d"
+  },
+  "TabItemModel.vb": {
+    "mtime": 1785789275.1889343,
+    "seen": 1797286255.6796365,
+    "ast_hash": "949314b6027b17aa5e0bb65054a4d7a4",
+    "semantic_hash": "949314b6027b17aa5e0bb65054a4d7a4"
+  },
+  "TabLifecycleManager.vb": {
+    "mtime": 1792329137.9226763,
+    "seen": 1797286255.6796365,
+    "ast_hash": "af8188496be9fd4c1d4c2cbf72e18751",
+    "semantic_hash": "af8188496be9fd4c1d4c2cbf72e18751"
+  },
+  "TabProcessManager.vb": {
+    "mtime": 1792329212.961786,
+    "seen": 1797286255.6796365,
+    "ast_hash": "8604b30bc229a5ced0b6a09d6d58785c",
+    "semantic_hash": "8604b30bc229a5ced0b6a09d6d58785c"
+  },
+  "ThemeManager.vb": {
+    "mtime": 1792270025.2327523,
+    "seen": 1797286255.6796365,
+    "ast_hash": "34b0a35b1eec0457c73cdb88825ec78e",
+    "semantic_hash": "34b0a35b1eec0457c73cdb88825ec78e"
+  },
+  "UserScriptManager.vb": {
+    "mtime": 1792330336.8070185,
+    "seen": 1797286255.6796365,
+    "ast_hash": "c1c098a94e3f5455e8c8f207e53b3964",
+    "semantic_hash": "c1c098a94e3f5455e8c8f207e53b3964"
+  },
+  "UserScriptMatcher.vb": {
+    "mtime": 1792309817.5846522,
+    "seen": 1797286255.6796365,
+    "ast_hash": "0881afddad123eb067380766c18a4fd1",
+    "semantic_hash": "0881afddad123eb067380766c18a4fd1"
+  },
+  "WindowsAuthenticationService.vb": {
+    "mtime": 1792308503.7265224,
+    "seen": 1797286255.6796365,
+    "ast_hash": "64145e0b64e51e43b00d8bc4436e648a",
+    "semantic_hash": "64145e0b64e51e43b00d8bc4436e648a"
+  },
+  "fb.Designer.vb": {
+    "mtime": 1743972692.6012049,
+    "seen": 1797286255.6796365,
+    "ast_hash": "c5b366b0ca421f2653bca36e87a11dcc",
+    "semantic_hash": "c5b366b0ca421f2653bca36e87a11dcc"
+  },
+  "fb.vb": {
+    "mtime": 1780656641.4406865,
+    "seen": 1797286255.6796365,
+    "ast_hash": "c06f5099bf4cc5e849b4a5c72ce238f0",
+    "semantic_hash": "c06f5099bf4cc5e849b4a5c72ce238f0"
+  },
+  "ftp.designer.vb": {
+    "mtime": 1792270025.2377737,
+    "seen": 1797286255.6796365,
+    "ast_hash": "636a324973d25387bfccf6c7c12a2042",
+    "semantic_hash": "636a324973d25387bfccf6c7c12a2042"
+  },
+  "ftp.vb": {
+    "mtime": 1792310369.5379972,
+    "seen": 1797286255.6796365,
+    "ast_hash": "69e7d79d543d65af5327e4537351ac2f",
+    "semantic_hash": "69e7d79d543d65af5327e4537351ac2f"
+  },
+  "gp.Designer.vb": {
+    "mtime": 1743972692.605218,
+    "seen": 1797286255.6796365,
+    "ast_hash": "f56ec5df56c21b3472fcc8ba72aa55df",
+    "semantic_hash": "f56ec5df56c21b3472fcc8ba72aa55df"
+  },
+  "gp.vb": {
+    "mtime": 1775681504.735919,
+    "seen": 1797286255.6796365,
+    "ast_hash": "5f1240b1d4dafbb318a40278a1d706c9",
+    "semantic_hash": "5f1240b1d4dafbb318a40278a1d706c9"
+  },
+  "mainForm.designer.vb": {
+    "mtime": 1792270025.2457726,
+    "seen": 1797286255.6806495,
+    "ast_hash": "f29036cd60cd8498f0f59b60f9aa5cc2",
+    "semantic_hash": "f29036cd60cd8498f0f59b60f9aa5cc2"
+  },
+  "mainForm.vb": {
+    "mtime": 1792270025.2498603,
+    "seen": 1797286255.6806495,
+    "ast_hash": "7bdc016388936ea43074655ab045b793",
+    "semantic_hash": "7bdc016388936ea43074655ab045b793"
+  },
+  "task manager.Designer.vb": {
+    "mtime": 1792329062.2988622,
+    "seen": 1797286255.6806495,
+    "ast_hash": "ffc4c745503c5f0f9531287e707c7ac0",
+    "semantic_hash": "ffc4c745503c5f0f9531287e707c7ac0"
+  },
+  "task manager.vb": {
+    "mtime": 1792329060.7473433,
+    "seen": 1797286255.6806495,
+    "ast_hash": "d54d00a2b62c0464f534152773e4d1b1",
+    "semantic_hash": "d54d00a2b62c0464f534152773e4d1b1"
+  },
+  "tests/K-Browser.Tests/AdBlockRequestFilterTests.vb": {
+    "mtime": 1792328799.5457292,
+    "seen": 1797286255.6806495,
+    "ast_hash": "15616ca432301b986b8c4793f1b355f5",
+    "semantic_hash": "15616ca432301b986b8c4793f1b355f5"
+  },
+  "tests/K-Browser.Tests/AdBlockRuleSetTests.vb": {
+    "mtime": 1792328698.6069436,
+    "seen": 1797286255.6806495,
+    "ast_hash": "822dac0df3dc4a85d2e92005e3accdd1",
+    "semantic_hash": "822dac0df3dc4a85d2e92005e3accdd1"
+  },
+  "tests/K-Browser.Tests/AppWideIconTests.vb": {
+    "mtime": 1792270025.256885,
+    "seen": 1797286255.6806495,
+    "ast_hash": "be5de188571463ed5b81eef7f62d2dc7",
+    "semantic_hash": "be5de188571463ed5b81eef7f62d2dc7"
+  },
+  "tests/K-Browser.Tests/AutofillSecurityTests.vb": {
+    "mtime": 1792308176.2635546,
+    "seen": 1797286255.6806495,
+    "ast_hash": "6dafd0398716314b4b96bb7962a09bf4",
+    "semantic_hash": "6dafd0398716314b4b96bb7962a09bf4"
+  },
+  "tests/K-Browser.Tests/BackupValidatorTests.vb": {
+    "mtime": 1792310253.321148,
+    "seen": 1797286255.6806495,
+    "ast_hash": "24820912bd80331d3a9e58e6ae7ad6d0",
+    "semantic_hash": "24820912bd80331d3a9e58e6ae7ad6d0"
+  },
+  "tests/K-Browser.Tests/BrowserSwitchesTests.vb": {
+    "mtime": 1792329184.7369945,
+    "seen": 1797286255.6806495,
+    "ast_hash": "fc791e88f9667a3e594733b02bea1db0",
+    "semantic_hash": "fc791e88f9667a3e594733b02bea1db0"
+  },
+  "tests/K-Browser.Tests/CookieCsvExportTests.vb": {
+    "mtime": 1792310075.45583,
+    "seen": 1797286255.6806495,
+    "ast_hash": "3640b6116a153d66e9c3f724696f4e57",
+    "semantic_hash": "3640b6116a153d66e9c3f724696f4e57"
+  },
+  "tests/K-Browser.Tests/CredentialCaptureTests.vb": {
+    "mtime": 1792308399.431968,
+    "seen": 1797286255.6806495,
+    "ast_hash": "1383da7ac18337ebe4f002d41c79622b",
+    "semantic_hash": "1383da7ac18337ebe4f002d41c79622b"
+  },
+  "tests/K-Browser.Tests/ExternalBrowserTests.vb": {
+    "mtime": 1792310311.2805502,
+    "seen": 1797286255.6806495,
+    "ast_hash": "0c3915508b3715d28a229389818d4dad",
+    "semantic_hash": "0c3915508b3715d28a229389818d4dad"
+  },
+  "tests/K-Browser.Tests/FaviconServiceTests.vb": {
+    "mtime": 1792270025.2578833,
+    "seen": 1797286255.6806495,
+    "ast_hash": "e78bb18e3ca5a2cb505560fe38fe2f5b",
+    "semantic_hash": "e78bb18e3ca5a2cb505560fe38fe2f5b"
+  },
+  "tests/K-Browser.Tests/FormResourceTests.vb": {
+    "mtime": 1792270025.2588954,
+    "seen": 1797286255.6806495,
+    "ast_hash": "f49f837a7c23944a3993078e83855d63",
+    "semantic_hash": "f49f837a7c23944a3993078e83855d63"
+  },
+  "tests/K-Browser.Tests/FtpSecurityTests.vb": {
+    "mtime": 1792310255.433269,
+    "seen": 1797286255.6806495,
+    "ast_hash": "604641a31a1f5d4dfc57abb4c93cd389",
+    "semantic_hash": "604641a31a1f5d4dfc57abb4c93cd389"
+  },
+  "tests/K-Browser.Tests/HistoryRecorderTests.vb": {
+    "mtime": 1792328527.9453986,
+    "seen": 1797286255.6806495,
+    "ast_hash": "c7b768b14f6b09412450de2737452e1f",
+    "semantic_hash": "c7b768b14f6b09412450de2737452e1f"
+  },
+  "tests/K-Browser.Tests/IconBindingTests.vb": {
+    "mtime": 1792270025.2598917,
+    "seen": 1797286255.6806495,
+    "ast_hash": "249fb2975ecddd4f852df878cbab7a50",
+    "semantic_hash": "249fb2975ecddd4f852df878cbab7a50"
+  },
+  "tests/K-Browser.Tests/IconServiceRenderTests.vb": {
+    "mtime": 1792270025.2608922,
+    "seen": 1797286255.6806495,
+    "ast_hash": "c40c0824b4eee217760f4386091fd7b4",
+    "semantic_hash": "c40c0824b4eee217760f4386091fd7b4"
+  },
+  "tests/K-Browser.Tests/IconToolStripRendererTests.vb": {
+    "mtime": 1792270025.2618911,
+    "seen": 1797286255.6806495,
+    "ast_hash": "6c408682423a106ac4ca3cece54f4abc",
+    "semantic_hash": "6c408682423a106ac4ca3cece54f4abc"
+  },
+  "tests/K-Browser.Tests/MemorySaverTests.vb": {
+    "mtime": 1792329095.8298693,
+    "seen": 1797286255.6806495,
+    "ast_hash": "69069415213a35810a0b701f89de54d8",
+    "semantic_hash": "69069415213a35810a0b701f89de54d8"
+  },
+  "tests/K-Browser.Tests/NewTabUrlTests.vb": {
+    "mtime": 1792329355.4180853,
+    "seen": 1797286255.6806495,
+    "ast_hash": "c88b2833f47e1acb91b02c91c0f38d87",
+    "semantic_hash": "c88b2833f47e1acb91b02c91c0f38d87"
+  },
+  "tests/K-Browser.Tests/PageScanTests.vb": {
+    "mtime": 1792330384.0047429,
+    "seen": 1797286255.6806495,
+    "ast_hash": "564f5d61d50aa7d2c814b5575c4bb9ed",
+    "semantic_hash": "564f5d61d50aa7d2c814b5575c4bb9ed"
+  },
+  "tests/K-Browser.Tests/PrivateSessionEndTests.vb": {
+    "mtime": 1792330195.7771852,
+    "seen": 1797286255.6806495,
+    "ast_hash": "a2d55b62c5479ff82ff143530b78ecd2",
+    "semantic_hash": "a2d55b62c5479ff82ff143530b78ecd2"
+  },
+  "tests/K-Browser.Tests/PrivateSessionSweepTests.vb": {
+    "mtime": 1792310074.3927503,
+    "seen": 1797286255.6806495,
+    "ast_hash": "219af6ebe65ab5ac49cc7b3642d21e61",
+    "semantic_hash": "219af6ebe65ab5ac49cc7b3642d21e61"
+  },
+  "tests/K-Browser.Tests/ProxyArgumentTests.vb": {
+    "mtime": 1792308555.8905404,
+    "seen": 1797286255.6806495,
+    "ast_hash": "4407f984205e7a22fa613f7fadfdf12a",
+    "semantic_hash": "4407f984205e7a22fa613f7fadfdf12a"
+  },
+  "tests/K-Browser.Tests/ResourceConsistencyTests.vb": {
+    "mtime": 1792270025.2633066,
+    "seen": 1797286255.6806495,
+    "ast_hash": "ef79ace02baaaaf95e26ecf4227b448c",
+    "semantic_hash": "ef79ace02baaaaf95e26ecf4227b448c"
+  },
+  "tests/K-Browser.Tests/SettingsLayoutTests.vb": {
+    "mtime": 1792329970.731609,
+    "seen": 1797286255.6806495,
+    "ast_hash": "8eae761fea3be7d9cd6559060dab8acf",
+    "semantic_hash": "8eae761fea3be7d9cd6559060dab8acf"
+  },
+  "tests/K-Browser.Tests/SettingsServiceCacheTests.vb": {
+    "mtime": 1792328880.6754494,
+    "seen": 1797286255.6806495,
+    "ast_hash": "0fc25d348b180f2f5011218032363984",
+    "semantic_hash": "0fc25d348b180f2f5011218032363984"
+  },
+  "tests/K-Browser.Tests/SiteFilterTests.vb": {
+    "mtime": 1792309898.0418015,
+    "seen": 1797286255.6806495,
+    "ast_hash": "0705150cfdbf09d89e83798fe9ea0ec7",
+    "semantic_hash": "0705150cfdbf09d89e83798fe9ea0ec7"
+  },
+  "tests/K-Browser.Tests/TestSupport.vb": {
+    "mtime": 1792270025.2644165,
+    "seen": 1797286255.6806495,
+    "ast_hash": "cf53d251be8ac1c7ee20482eec71b3f2",
+    "semantic_hash": "cf53d251be8ac1c7ee20482eec71b3f2"
+  },
+  "tests/K-Browser.Tests/UserScriptLoadingTests.vb": {
+    "mtime": 1792330311.395797,
+    "seen": 1797286255.6806495,
+    "ast_hash": "ebc64fc030a166df40988f7c3949ea89",
+    "semantic_hash": "ebc64fc030a166df40988f7c3949ea89"
+  },
+  "tests/K-Browser.Tests/UserScriptMatcherTests.vb": {
+    "mtime": 1792309766.3323996,
+    "seen": 1797286255.6806495,
+    "ast_hash": "f12f608d2bbabd4671db896b75be6f34",
+    "semantic_hash": "f12f608d2bbabd4671db896b75be6f34"
+  },
+  "tests/K-Browser.Tests/WindowsAuthenticationTests.vb": {
+    "mtime": 1792308489.9502983,
+    "seen": 1797286255.6806495,
+    "ast_hash": "617099e70261a3be59325a35a2f70035",
+    "semantic_hash": "617099e70261a3be59325a35a2f70035"
+  },
+  "tw.Designer.vb": {
+    "mtime": 1743972692.6089735,
+    "seen": 1797286255.6806495,
+    "ast_hash": "6a51f7b9a702af322c75a8b9f0b78e9e",
+    "semantic_hash": "6a51f7b9a702af322c75a8b9f0b78e9e"
+  },
+  "tw.vb": {
+    "mtime": 1780656636.66348,
+    "seen": 1797286255.6806495,
+    "ast_hash": "7e28b0c9ac70c274236c2a5df75404c7",
+    "semantic_hash": "7e28b0c9ac70c274236c2a5df75404c7"
+  },
+  "install_vbnet_parser.py": {
+    "mtime": 1797286300.0486772,
+    "seen": 1797286378.7929873,
+    "ast_hash": "c1bc1261d206d72bb7e3baead2c7730c",
+    "semantic_hash": "c1bc1261d206d72bb7e3baead2c7730c"
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "nodes": [
+    {
+      "id": "build_installer",
+      "label": "build-installer.ps1",
+      "file_type": "code",
+      "source_file": "build-installer.ps1",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "k_browser_sln_k_browser",
+      "label": "k-browser.sln",
+      "file_type": "code",
+      "source_file": "k-browser.sln",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "k_browser_vbproj_k_browser",
+      "label": "k-browser",
+      "file_type": "code",
+      "source_file": "k-browser.vbproj",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "tests",
+      "label": "tests",
+      "file_type": "code",
+      "source_file": "tests",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "tests_k_browser_tests_k_browser_tests",
+      "label": "K-Browser.Tests",
+      "file_type": "code",
+      "source_file": "tests/K-Browser.Tests/K-Browser.Tests.vbproj",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "k_browser_vbproj_k_browser",
+      "label": "k-browser.vbproj",
+      "file_type": "code",
+      "source_file": "k-browser.vbproj",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "k_browser_vbproj_framework_net8_0_windows",
+      "label": "net8.0-windows",
+      "file_type": "concept",
+      "source_file": "k-browser.vbproj",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "nuget_microsoft_web_webview2",
+      "label": "Microsoft.Web.WebView2 (1.0.2903.40)",
+      "file_type": "code",
+      "source_file": "k-browser.vbproj",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "nuget_system_configuration_configurationmanager",
+      "label": "System.Configuration.ConfigurationManager (8.0.0)",
+      "file_type": "code",
+      "source_file": "k-browser.vbproj",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "nuget_system_security_cryptography_protecteddata",
+      "label": "System.Security.Cryptography.ProtectedData (8.0.0)",
+      "file_type": "code",
+      "source_file": "k-browser.vbproj",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "k_browser_vbproj_sdk_microsoft_net_sdk",
+      "label": "Microsoft.NET.Sdk",
+      "file_type": "concept",
+      "source_file": "k-browser.vbproj",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "tests_k_browser_tests_k_browser_tests",
+      "label": "K-Browser.Tests.vbproj",
+      "file_type": "code",
+      "source_file": "tests/K-Browser.Tests/K-Browser.Tests.vbproj",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "tests_k_browser_tests_k_browser_tests_vbproj_framework_net8_0_windows",
+      "label": "net8.0-windows",
+      "file_type": "concept",
+      "source_file": "tests/K-Browser.Tests/K-Browser.Tests.vbproj",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "nuget_microsoft_net_test_sdk",
+      "label": "Microsoft.NET.Test.Sdk (17.11.1)",
+      "file_type": "code",
+      "source_file": "tests/K-Browser.Tests/K-Browser.Tests.vbproj",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "nuget_xunit",
+      "label": "xunit (2.9.2)",
+      "file_type": "code",
+      "source_file": "tests/K-Browser.Tests/K-Browser.Tests.vbproj",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "nuget_xunit_runner_visualstudio",
+      "label": "xunit.runner.visualstudio (2.8.2)",
+      "file_type": "code",
+      "source_file": "tests/K-Browser.Tests/K-Browser.Tests.vbproj",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "k_browser_vbproj_k_browser",
+      "label": "k-browser.vbproj",
+      "file_type": "code",
+      "source_file": "k-browser.vbproj",
+      "source_location": null,
+      "_origin": "ast"
+    },
+    {
+      "id": "tests_k_browser_tests_k_browser_tests_vbproj_sdk_microsoft_net_sdk",
+      "label": "Microsoft.NET.Sdk",
+      "file_type": "concept",
+      "source_file": "tests/K-Browser.Tests/K-Browser.Tests.vbproj",
+      "source_location": null,
+      "_origin": "ast"
+    }
+  ],
+  "edges": [
+    {
+      "source": "k_browser_sln_k_browser",
+      "target": "k_browser_sln_k_browser",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "k-browser.sln",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "k_browser_sln_k_browser",
+      "target": "tests",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "k-browser.sln",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "k_browser_sln_k_browser",
+      "target": "tests_k_browser_tests_k_browser_tests",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "k-browser.sln",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "k_browser_vbproj_k_browser",
+      "target": "k_browser_vbproj_framework_net8_0_windows",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "k-browser.vbproj",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "k_browser_vbproj_k_browser",
+      "target": "nuget_microsoft_web_webview2",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "k-browser.vbproj",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "k_browser_vbproj_k_browser",
+      "target": "nuget_system_configuration_configurationmanager",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "k-browser.vbproj",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "k_browser_vbproj_k_browser",
+      "target": "nuget_system_security_cryptography_protecteddata",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "k-browser.vbproj",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "k_browser_vbproj_k_browser",
+      "target": "k_browser_vbproj_sdk_microsoft_net_sdk",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "k-browser.vbproj",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tests_k_browser_tests_k_browser_tests",
+      "target": "tests_k_browser_tests_k_browser_tests_vbproj_framework_net8_0_windows",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/K-Browser.Tests/K-Browser.Tests.vbproj",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tests_k_browser_tests_k_browser_tests",
+      "target": "nuget_microsoft_net_test_sdk",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/K-Browser.Tests/K-Browser.Tests.vbproj",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tests_k_browser_tests_k_browser_tests",
+      "target": "nuget_xunit",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/K-Browser.Tests/K-Browser.Tests.vbproj",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tests_k_browser_tests_k_browser_tests",
+      "target": "nuget_xunit_runner_visualstudio",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/K-Browser.Tests/K-Browser.Tests.vbproj",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tests_k_browser_tests_k_browser_tests",
+      "target": "k_browser",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/K-Browser.Tests/K-Browser.Tests.vbproj",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tests_k_browser_tests_k_browser_tests",
+      "target": "tests_k_browser_tests_k_browser_tests_vbproj_sdk_microsoft_net_sdk",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/K-Browser.Tests/K-Browser.Tests.vbproj",
+      "weight": 1.0,
+      "_origin": "ast"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "failed_sources": [
+    "C:\\Users\\dennis\\Documents\\GitHub\\k-browser\\YourProject.vbproj"
+  ],
+  "extracted_sources": [
+    "C:\\Users\\dennis\\Documents\\GitHub\\k-browser\\.vs\\k-browser.vbproj.dtbcache.json",
+    "C:\\Users\\dennis\\Documents\\GitHub\\k-browser\\.vs\\k-browser\\v17\\DocumentLayout.backup.json",
+    "C:\\Users\\dennis\\Documents\\GitHub\\k-browser\\.vs\\k-browser\\v17\\DocumentLayout.json",
+    "C:\\Users\\dennis\\Documents\\GitHub\\k-browser\\.vs\\k-browser\\v17\\ResourceExplorer\\settings.json",
+    "C:\\Users\\dennis\\Documents\\GitHub\\k-browser\\YourProject.vbproj",
+    "C:\\Users\\dennis\\Documents\\GitHub\\k-browser\\build-installer.ps1",
+    "C:\\Users\\dennis\\Documents\\GitHub\\k-browser\\k-browser.sln",
+    "C:\\Users\\dennis\\Documents\\GitHub\\k-browser\\k-browser.vbproj",
+    "C:\\Users\\dennis\\Documents\\GitHub\\k-browser\\tests\\K-Browser.Tests\\K-Browser.Tests.vbproj"
+  ]
+}

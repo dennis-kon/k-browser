@@ -1,0 +1,6 @@
+C:\Users\dennis\Documents\GitHub\k-browser\Codebase_Documentation.md
+C:\Users\dennis\Documents\GitHub\k-browser\ThirdPartyNotices.txt
+C:\Users\dennis\Documents\GitHub\k-browser\VERSION.md
+C:\Users\dennis\Documents\GitHub\k-browser\docs\superpowers\plans\2026-10-17-fluent-icons.md
+C:\Users\dennis\Documents\GitHub\k-browser\docs\superpowers\specs\2026-10-17-fluent-icons-design.md
+C:\Users\dennis\Documents\GitHub\k-browser\obj\Debug\k-browser.vbproj.FileListAbsolute.txt
